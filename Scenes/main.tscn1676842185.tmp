@@ -1,0 +1,266 @@
+[gd_scene format=3 uid="uid://dhqlgw7k4siek"]
+
+[ext_resource type="Script" uid="uid://b5g1rliwj5lpe" path="res://Scripts/scene_setup.gd" id="1_bo1nx"]
+[ext_resource type="Script" uid="uid://cgnbil386vdse" path="res://Scripts/sounds_grid_spacer.gd" id="2_8gbba"]
+
+[node name="Main" type="Control" unique_id=460293868]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bo1nx")
+
+[node name="BG" type="ColorRect" parent="." unique_id=86624625]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1495459947]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer" unique_id=1713063755]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="Sidebar" type="VBoxContainer" parent="HBoxContainer/ScrollContainer" unique_id=965655010]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=596800937]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button2" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=629752635]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button3" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=2040074441]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button4" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=516714279]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button5" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=1931619095]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button6" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=261335237]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button7" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=701548973]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button8" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=889937468]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button9" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=82478940]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button10" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=677674632]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button11" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=624054973]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button12" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=2037183362]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button13" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=774805469]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button14" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=294562664]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button15" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=1634115327]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button16" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=288904361]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button17" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=2028814544]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button18" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=626091504]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button19" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=1002191205]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button20" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=1436907184]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="Button21" type="Button" parent="HBoxContainer/ScrollContainer/Sidebar" unique_id=705274282]
+layout_mode = 2
+text = "Soundboard 1"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer" unique_id=1657423522]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Soundboard" type="VBoxContainer" parent="HBoxContainer/HBoxContainer" unique_id=1926054033]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="View Settings" type="ScrollContainer" parent="HBoxContainer/HBoxContainer/Soundboard" unique_id=1518396852]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+
+[node name="View settings" type="HBoxContainer" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings" unique_id=1764671247]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings/View settings" unique_id=1691515994]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings/View settings" unique_id=121728108]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings/View settings" unique_id=746539850]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings/View settings" unique_id=1852315440]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ColorRect5" type="ColorRect" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings/View settings" unique_id=1309660477]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ColorRect6" type="ColorRect" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings/View settings" unique_id=890633988]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ColorRect7" type="ColorRect" parent="HBoxContainer/HBoxContainer/Soundboard/View Settings/View settings" unique_id=1380549606]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Sounds" type="ScrollContainer" parent="HBoxContainer/HBoxContainer" unique_id=218454331]
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="HBoxContainer/HBoxContainer/Sounds" unique_id=55987718]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 7
+script = ExtResource("2_8gbba")
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=204234384]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=963120125]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1679842991]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1675180182]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect5" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1761254499]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect6" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=749618035]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect7" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=252617294]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect8" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1542710378]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect9" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1927764094]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect10" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=84336115]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect11" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=419975627]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect12" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1103823857]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect13" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=259676071]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect14" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1621922281]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect15" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1835057192]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect16" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=1129199848]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect17" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=792558764]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect18" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=290893386]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect19" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=339870363]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect20" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=478497788]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="ColorRect21" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sounds/GridContainer" unique_id=2017747540]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="Sound Editor" type="VBoxContainer" parent="HBoxContainer/HBoxContainer" unique_id=958576266]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/HBoxContainer/Sound Editor" unique_id=1092042897]
+layout_mode = 2
+size_flags_vertical = 3
